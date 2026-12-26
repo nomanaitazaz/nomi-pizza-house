@@ -12,16 +12,16 @@ This repository contains an independent JavaScript example of selected workflow 
 
 ## Customer flow
 
-![Customer workflow in n8n](images/customer.png)
+![Customer workflow in n8n](customer.png)
 
 Gemini handles English and Roman Urdu conversations. The workflow reads conversation memory and parses order details. A price inquiry should leave the order unchanged. Customer approval requires a complete, unchanged summary. One small pizza at Rs. 800 plus two large pizzas at Rs. 1,800 each and a single Rs. 150 delivery fee comes to Rs. 4,550.
 
 ## Owner flow
 
-![First owner decision with sending disabled](images/owner.png)
+![First owner decision with sending disabled](owner.png)
 
 The owner workflow checks the sender, parses the command and looks up an order awaiting owner approval. Only an owner decision can move it to Accepted or Rejected.
 
-![Repeat command stops at the lookup](images/repeat.png)
+![Repeat command stops at the lookup](repeat.png)
 
 See [test notes](TESTS.md) for evidence and limits.
